@@ -1,0 +1,80 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+}
+
+/* Video de fondo */
+#bgvideo {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  min-width: 100%;
+  min-height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+.extra {
+  opacity: 0;
+  transition: opacity 2s ease-in;
+  position: absolute;
+}
+
+.snoopy {
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 120px;
+}
+
+.poema {
+  position: relative;
+  top: 30%;
+  font-size: 1.6rem;
+  color: rgb(12, 2, 2);
+  text-align: center;
+}
+
+.verso {
+  opacity: 0;
+  transition: opacity 2s ease-in;
+}
+
+/* Brillo suave al aparecer */
+.verso.visible {
+  opacity: 1;
+  text-shadow: 0 0 10px #ffffff, 0 0 20px #87cefa;
+}
+
+.firma {
+  opacity: 0;
+  text-align: center;
+  margin-top: 40px;
+  font-size: 1.8rem;
+  color: #110202;
+  text-shadow: 0 0 15px #ff69b4, 0 0 30px #ff1493;
+  transition: opacity 2s ease-in;
+}
+.firma.visible {
+  opacity: 1;
+  animation: parpadeo 3s infinite alternate;
+}
+
+@keyframes parpadeo {
+  from { text-shadow: 0 0 15px #ff69b4, 0 0 30px #ff1493; }
+  to { text-shadow: 0 0 25px #ffb6c1, 0 0 40px #ff69b4; }
+}
+
+
+
+
+
+
+
+
+
+
+
+
